@@ -25,7 +25,7 @@ pip install eel psutil pywin32 WMI
 ### Paso 2: Estructura del proyecto
 
 ```
-tu_proyecto/
+task-manager/
 │
 ├── main.py              (Backend Python)
 ├── requirements.txt     (Dependencias)
