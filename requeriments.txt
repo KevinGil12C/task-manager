@@ -1,0 +1,4 @@
+eel
+psutil
+pywin32
+WMI
